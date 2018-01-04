@@ -6,10 +6,7 @@
 4. Settings -> Developer Options -> Enable USB debugging
 
 Sony Xperia X - CDA, DRM-Keys, Bootloader
-It should be known by now that Jolla will be releasing an IMAGE for the Sony Xperia X. The image will only appear for the single-sim version, i. e. F5121. An image for the dual-sim variant (F5122) is not planned at the moment. Nor what the image will cost.
-Since I'm impatient in some things, I'm already getting the single-sim variant, but the other reason is that I wanted to write a hotwo as you can prepare your smartphone.
-Since I am a Linux user, the following steps have been carried out accordingly under Linux. Windows or MacOS users may need to install the ADB drivers first. Basically, it should be similar for all systems.
- 
+
 Topic Guarantee
 Unfortunately there is no information on how to flash SFOS to the device. Most likely you will become an AOSP ROM and the matching SFOS ROM Flashen. Accordingly, you have to unlock your bootloader, which in turn will void your warranty:
 Terms & conditions
