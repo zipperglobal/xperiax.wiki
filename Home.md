@@ -5,7 +5,7 @@
 3. Tap on build number enough times to 'become developer'
 4. Settings -> Developer Options -> Enable USB debugging
 
-[Howto] Sony Xperia X - Part 1 - CDA, DRM-Keys, Bootloader
+Sony Xperia X - CDA, DRM-Keys, Bootloader
 It should be known by now that Jolla will be releasing an IMAGE for the Sony Xperia X. The image will only appear for the single-sim version, i. e. F5121. An image for the dual-sim variant (F5122) is not planned at the moment. Nor what the image will cost.
 Since I'm impatient in some things, I'm already getting the single-sim variant, but the other reason is that I wanted to write a hotwo as you can prepare your smartphone.
 Since I am a Linux user, the following steps have been carried out accordingly under Linux. Windows or MacOS users may need to install the ADB drivers first. Basically, it should be similar for all systems.
@@ -123,7 +123,7 @@ That's it! You have now successfully read out your CDA, possibly made a downgrad
 
 AND IF YOU WANT TO GO BACK TO ANDROID SAFELY
 
-[Howto] Sony Xperia X - Resetting everything to factory settings
+Sony Xperia X - Resetting everything to factory settings
  
  
 How to completely reset your Xperia X back to factory settings. There are some reasons, either you don't like Sailfish OS, you want to sell the device or send it in for repair. The last one is not guaranteed, because you had to unlock the bootloader before. Nevertheless, I'll explain how to install the DRM-Keys on your device and how to install the correct CDA firmware.
