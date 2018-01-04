@@ -94,8 +94,8 @@ Read the file only once and check if the files have a size of 2.097.152 bytes, i
 ### Method 1: Unlock code request via Sony site and enter via terminal
 
 The unlocking itself is relatively quick. Remember that your IMEI number will be flagged by Sony and you have no guarantee!
-Go back to the Settings > Developer Option > Enable OEM unlock and confirm with ACTIVATE.
-Two. Now we need the unlock code. You can get it on the Sony site. SONY PAGE  https://developer.sonymobile.com/unlockbootloader/email-verification/ 
+1. Go back to the Settings > Developer Option > Enable OEM unlock and confirm with ACTIVATE.
+2. Now we need the unlock code. You can get it on the Sony site. SONY PAGE  https://developer.sonymobile.com/unlockbootloader/email-verification/ 
 3. enter a valid e-mail address. You will receive an email where you can complete the verification by clicking on "Click here to proceed".
 4. a new tab opens where you have to enter your IMEI number (IMEI No. you will find e. g. in which you can call *#06#). Additionally you have to click on the two agreements below. This will void your warranty and any repair will be charged. If you agree to this, click on "Submit".
 5. now you get your bootloader unlock code which looks like this: 
@@ -144,7 +144,7 @@ The following steps are taken. First we play Android 6.0.1, then TWRP to import 
 ## Android 6.0.1 Flashing
 
  
-We already have the matching FTF file from part 1, if not, please read the first part.
+We already have the matching FTF file from part above, if not, please read the first part.
 Starts the flash tool without root privileges: sudo. /FlashTool
 Click on the flash symbol in the upper left corner and in the new window "Flashmode".
 Switches to the FlashTool path under Source folder: /home/YOUR_NAME/. flashTool/firmwares
