@@ -9,15 +9,16 @@ Sony Xperia X - CDA, DRM-Keys, Bootloader
 
 Topic Guarantee
 Unfortunately there is no information on how to flash SFOS to the device. Most likely you will become an AOSP ROM and the matching SFOS ROM Flashen. Accordingly, you have to unlock your bootloader, which in turn will void your warranty:
-Terms & conditions
-[] I acknowledge that I may void the warranty of my device by unlocking the boot loader.
-I acknowledge that, if Sony does perform any warranty repairs, Sony may charge a service fee for additional costs associated with the modified software.
+
+**Terms & conditions**
+**[] I acknowledge that I may void the warranty of my device by unlocking the boot loader.**
+**[]I acknowledge that, if Sony does perform any warranty repairs, Sony may charge a service fee for additional costs associated with the modified software.**
+
 Both must be checked and accepted to get the unlock code.
-The question is, can Sony tell if you unlocked your bootloader on your phone or not? You may have to get the unlock code and then decide otherwise and not unlock your bootloader. Then you should continue to have the guarantee claims. If you know more about it or have experience, feel free to contact me.
+
  
-What do I want to do with this howto?
-First things first. With this Howto, I will NOT give you a WARRANTY that you can restore Sony's warranty. It's just a theory! And I can't tell you if it really works! And I do NOT assume any liability & warranty if YOU shoot your smartphone. If the manual should have a mistake, please let me know.
-It's like this: The Sony devices have received a certain firmware version. Often adapted to the mobile phone provider. For example, on the T-Com devices there is a branding that shows the company logo when booting and also includes any pre-installed apps. The serial number or IMEI number will most likely have the information somewhere in the Sony system that the device has actually received a certain firmware (Customization Version). When downgrading, a different firmware is usually used, since it is very often the case that the specific firmware cannot be found on the net, let alone downloaded. However, it would still be wise to read out this customization version to possibly return to it later. The appropriate FTF file with the correct CDA information can be created by XperiFirm.
+We will NOT give you a WARRANTY that you can restore Sony's warranty. It's just a theory!
+The Sony devices have received a certain firmware version. Often adapted to the mobile phone provider. For example, on the T-Com devices there is a branding that shows the company logo when booting and also includes any pre-installed apps. The serial number or IMEI number will most likely have the information somewhere in the Sony system that the device has actually received a certain firmware (Customization Version). When downgrading, a different firmware is usually used, since it is very often the case that the specific firmware cannot be found on the net, let alone downloaded. However, it would still be wise to read out this customization version to possibly return to it later. The appropriate FTF file with the correct CDA information can be created by XperiFirm.
 In addition, Sony devices have so-called "DRM keys". When the bootloader is unlocked, these are lost. However, you can save them, but only under Android 6.0. x. Therefore, some people will have to downgrade their device.
 If the device has to be sent in for repair, you can close the correct firmware bottles (6.0. x), restore the DRM-Keys, close the bootloader and best of all update it to the current firmware.
  
