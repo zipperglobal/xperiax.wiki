@@ -104,8 +104,23 @@ Once you’ve done this, instead of fully rebooting, the blue boot options menu 
 C:/flashtool/drivers/
 Double click on the **Flashtool-drivers.exe** and click **Next**.
 7. Select your device from the large list of devices and Click install.
-Follow the onscreen prompts and say yes to everything. It’s totally safe.
-8. You are now ready to use Flashtool with your Sony Xperia device.
+Follow the onscreen prompts and say yes to everything. You are now ready to use Flashtool with your Sony Xperia device
+8. Reboot your PC to enter a regular (driver enforced mode)
+9. start FlashTool with admin rights
+13. above you have several symbols, click on the black white and round logo with the letters XF.
+14. Xperifirm starts in the new window. On the left side of the 2016 list, select Xperia X - Suzu and F5121.
+15. All available firmware is now listed on the right. Scrolls all the way down and selects 1301-2283 - Internal - Commerial and Journalists.
+Further to the right you can see the matching Android 6.0.1 firmware (34.0. A. 1.264 / R2A) under "Aviable Firmware". Click on it once and a new window will open. There you can see more information and the size of 2,55GB. Now click on Download. XperiFirm now downloads the appropriate firmware and converts it into an FTF file. This may take some time depending on your PC's performance.
+Now closes all XperiFirm windows and the flash tool.
+16. start flash tool without admin rights
+17. Now hold down VOL DOWN on your smartphone, i. e. press POWER button and plug the USB cable in your computer. The device should now be recognized by FlashTool (INFO - Device connected in flash mode). A lamp should jump from red to green at the top.
+18. Now click on the flash icon in the upper left corner and select Flash Mode in the new window > click OK
+19. at "Source folder" we change to "C:/Users/<yourusername>/.flashtool/firmwares/".
+20. you should find a Sony Xperia X entry in the firmware area. Click the black arrow to the left of the text. F5121 should now appear underneath. Again on the black arrow > Commercial Journalists and once again on the black arrow > 34.0. A. 1.264
+21. when the flash windows opens at **Wipe **we choose everything from **APPS_LOG, DIAG, SSD, USERDATA**
+22. Now click on Flash (bottom right corner) and it can take some time until it starts and you get the question "**A FSC script is found: 34.0. fsc. Do you want to use it?**" Answer her **YES**. Wait until the procedure ends
+23. After the firmware has been flashed, disconnect the smartphone from the cable and start it. Click OK to confirm the info with NFC.
+24. Quickly reactivate USB debugging and we'll go to the next step!
 
 ## Saving DRM Keys
 Reading out the DRM keys is quite easy. After downgrading, the smartphone needs to be briefly configured to enable USB debugging again, see above.
