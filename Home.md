@@ -118,7 +118,7 @@ Now closes all XperiFirm windows and the flash tool.
 18. start flash tool without admin rights
 19. Now hold down VOL DOWN on your smartphone, i. e. press POWER button and plug the USB cable in your computer. The device should now be recognized by FlashTool (INFO - Device connected in flash mode). A lamp should jump from red to green at the top.
 20. Now click on the flash icon in the upper left corner and select Flash Mode in the new window > click OK
-21. at "Source folder" we change to "C:/Users/<yourusername>/.flashtool/firmwares/".
+21. at "Source folder" we change to "C:/Users/USERNAME/.flashtool/firmwares/".
 22. you should find a Sony Xperia X entry in the firmware area. Click the black arrow to the left of the text. F5121 should now appear underneath. Again on the black arrow > Commercial Journalists and once again on the black arrow > 34.0. A. 1.264
 23. when the flash windows opens at **Wipe **we choose everything from **APPS_LOG, DIAG, SSD, USERDATA**
 24. Now click on Flash (bottom right corner) and it can take some time until it starts and you get the question "**A FSC script is found: 34.0. fsc. Do you want to use it?**" Answer her **YES**. Wait until the procedure ends
