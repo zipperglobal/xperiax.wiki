@@ -56,7 +56,9 @@ Downgrading is only necessary if Android 7 (Nougat) is installed on your smartph
 After restarting, follow the steps that appear on your phone.
 4. activates the developer mode: Setting > About the phone > Tap 7x on build number > Returns to the setting > Developer option > Scrolls down and activates USB debugging and confirms it with OK
 5. shut the smartphone down again
+
 **LINUX GUIDE**
+
 6. open your terminal on your PC and go to the path where you unpacked the flash tool and enter the following command line: /FlashTool
 7. after the tool is fully loaded we close it again.
 8. under "Preparation" you will find the link to XDA Developers. There you can download the *. exe file. However, Linux users still have to type in a few command lines - Answers every question with "Y". If you get an error message at "cert-sync" it's not so bad, it works anyway.
@@ -78,7 +80,41 @@ Now click on the flash icon in the upper left corner and select Flash Mode in th
 24. Now we click on Flash in the bottom right corner and it can take some time until it starts and you get the question "A FSC script is found: 34.0. fsc. Do you want to use it?" Answer her YES. Wait until the procedure ends
 25. After the firmware has been flashed, disconnect the smartphone from the cable and start it. Click OK to confirm the info with NFC.
 26. Quickly reactivate USB debugging and we'll go to the next step!
+
 **WINDOWS GUIDE**
+You can find the latest version (which is 0.9.23.2 as of now) at the official website.
+
+Setup Flashtool
+
+flashtool
+
+Download the latest version from here and double click on the Exe file to begin installation like you would install any other software. If you didn’t change the name, the file should be named flashtool-xxxxx-windows.exe
+ Once installed, go to the installation folder. If unchanged, it is usually C:/flashtool/
+Open the folder named firmwares and select the file named X10_V1_BLRelock.ftf
+Move this file to
+C:/Users/<yourusername>/.flashtool/firmwares/
+Go back to the installation folder and launch flashtool, or you can do that from the Start menu.
+You’ll notice there are two versions. If your system is 64-bit, run Flashtool64 otherwise run Flashtool.
+It will then sync the device list from Github. This happens every time you run it. flashtool
+Install Flashtool Drivers
+
+Next, you will need to install drivers for your device. 64-bit versions of Windows 10 and 8 include a “driver signature enforcement” feature. This restricts the system from loading drivers not signed by Microsoft. We will need to temporarily disable this feature. Windows 7 users can directly skip to Step.
+
+Click on Start and then click on the Shutdown button. Press and hold the shift key while clicking Restart. 
+Once you’ve done this, instead of fully rebooting, the blue boot options menu displays. Click on Troubleshoot.
+
+
+
+Select Advanced options> Startup Settings. 
+Click Restart. When your PC restarts, the Startup Settings menu displays. 
+Select Disable driver signature enforcement by pressing 7 or F7 on your keyboard.
+Your PC will boot with driver signature enforcement disabled and you’ll be able to install Flashtool drivers. The next time you restart your PC, driver signature enforcement will be enabled again.
+Go back to the installation folder and go to the folder named drivers.
+C:/flashtool/drivers/
+Double click on the Flashtool-drivers.exe and click Next.
+Select your device from the large list of devices and Click install.
+Follow the onscreen prompts and say yes to everything. It’s totally safe.
+You are now ready to use Flashtool with your Sony Xperia device.
 
 ## Saving DRM Keys
 Reading out the DRM keys is quite easy. After downgrading, the smartphone needs to be briefly configured to enable USB debugging again, see above.
