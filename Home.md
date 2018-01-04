@@ -57,7 +57,7 @@ After restarting, follow the steps that appear on your phone.
 4. activates the developer mode: Setting > About the phone > Tap 7x on build number > Returns to the setting > Developer option > Scrolls down and activates USB debugging and confirms it with OK
 5. shut the smartphone down again
 
-**LINUX GUIDE**
+### LINUX GUIDE
 
 6. open your terminal on your PC and go to the path where you unpacked the flash tool and enter the following command line: /FlashTool
 7. after the tool is fully loaded we close it again.
@@ -81,7 +81,7 @@ Now click on the flash icon in the upper left corner and select Flash Mode in th
 25. After the firmware has been flashed, disconnect the smartphone from the cable and start it. Click OK to confirm the info with NFC.
 26. Quickly reactivate USB debugging and we'll go to the next step!
 
-**WINDOWS GUIDE**
+### WINDOWS GUIDE
 
 You can find the latest version (which is 0.9.23.2 as of now) at the official website (http://www.flashtool.net/downloads_windows.php).
 Download the latest version from here and double click on the .exe file to begin installation.
@@ -93,37 +93,37 @@ It will then sync the device list from Github. This happens every time you run i
 
 Next, you will need to install drivers for your device. 64-bit versions of Windows 10 and 8 include a “**driver signature enforcement**” feature. This restricts the system from loading drivers not signed by Microsoft. We will need to temporarily disable this feature. Windows 7 users can directly skip to Step.
 
-1. Click on Start and then click on the Shutdown button. Press and hold the shift key while clicking Restart. 
+6. Click on Start and then click on the Shutdown button. Press and hold the shift key while clicking Restart. 
 Once you’ve done this, instead of fully rebooting, the blue boot options menu displays.
 
-2. Click on **Troubleshoot** Select **Advanced options**> **Startup Settings** Click **Restart**. 
-3. your PC restarts, the Startup Settings menu displays. 
-4. Select Disable driver signature enforcement by pressing 7 or F7 on your keyboard.
-5. PC will boot with driver signature enforcement disabled and you’ll be able to install **Flashtool drivers**. The next time you restart your PC, driver signature enforcement will be enabled again.
-6. Go back to the installation folder and go to the folder named drivers.
+7. Click on **Troubleshoot** Select **Advanced options**> **Startup Settings** Click **Restart**. 
+8. your PC restarts, the Startup Settings menu displays. 
+9. Select Disable driver signature enforcement by pressing 7 or F7 on your keyboard.
+10. PC will boot with driver signature enforcement disabled and you’ll be able to install **Flashtool drivers**. The next time you restart your PC, driver signature enforcement will be enabled again.
+11. Go back to the installation folder and go to the folder named drivers.
 C:/flashtool/drivers/
 Double click on the **Flashtool-drivers.exe** and click **Next**.
-7. Select your device from the large list of devices and Click install.
+12. Select your device from the large list of devices and Click install.
 Follow the onscreen prompts and say yes to everything. You are now ready to use Flashtool with your Sony Xperia device
-8. Reboot your PC to enter a regular (driver enforced mode)
+13. Reboot your PC to enter a regular (driver enforced mode)
 
 **Download and Flash Marshmellow**
 
-9. start FlashTool with admin rights
-13. above you have several symbols, click on the black white and round logo with the letters XF.
-14. Xperifirm starts in the new window. On the left side of the 2016 list, select Xperia X - Suzu and F5121.
-15. All available firmware is now listed on the right. Scrolls all the way down and selects 1301-2283 - Internal - Commerial and Journalists.
+14. start FlashTool with admin rights
+15. above you have several symbols, click on the black white and round logo with the letters XF.
+16. Xperifirm starts in the new window. On the left side of the 2016 list, select Xperia X - Suzu and F5121.
+17. All available firmware is now listed on the right. Scrolls all the way down and selects 1301-2283 - Internal - Commerial and Journalists.
 Further to the right you can see the matching Android 6.0.1 firmware (34.0. A. 1.264 / R2A) under "Aviable Firmware". Click on it once and a new window will open. There you can see more information and the size of 2,55GB. Now click on Download. XperiFirm now downloads the appropriate firmware and converts it into an FTF file. This may take some time depending on your PC's performance.
 Now closes all XperiFirm windows and the flash tool.
-16. start flash tool without admin rights
-17. Now hold down VOL DOWN on your smartphone, i. e. press POWER button and plug the USB cable in your computer. The device should now be recognized by FlashTool (INFO - Device connected in flash mode). A lamp should jump from red to green at the top.
-18. Now click on the flash icon in the upper left corner and select Flash Mode in the new window > click OK
-19. at "Source folder" we change to "C:/Users/<yourusername>/.flashtool/firmwares/".
-20. you should find a Sony Xperia X entry in the firmware area. Click the black arrow to the left of the text. F5121 should now appear underneath. Again on the black arrow > Commercial Journalists and once again on the black arrow > 34.0. A. 1.264
-21. when the flash windows opens at **Wipe **we choose everything from **APPS_LOG, DIAG, SSD, USERDATA**
-22. Now click on Flash (bottom right corner) and it can take some time until it starts and you get the question "**A FSC script is found: 34.0. fsc. Do you want to use it?**" Answer her **YES**. Wait until the procedure ends
-23. After the firmware has been flashed, disconnect the smartphone from the cable and start it. Click OK to confirm the info with NFC.
-24. Quickly reactivate USB debugging and we'll go to the next step!
+18. start flash tool without admin rights
+19. Now hold down VOL DOWN on your smartphone, i. e. press POWER button and plug the USB cable in your computer. The device should now be recognized by FlashTool (INFO - Device connected in flash mode). A lamp should jump from red to green at the top.
+20. Now click on the flash icon in the upper left corner and select Flash Mode in the new window > click OK
+21. at "Source folder" we change to "C:/Users/<yourusername>/.flashtool/firmwares/".
+22. you should find a Sony Xperia X entry in the firmware area. Click the black arrow to the left of the text. F5121 should now appear underneath. Again on the black arrow > Commercial Journalists and once again on the black arrow > 34.0. A. 1.264
+23. when the flash windows opens at **Wipe **we choose everything from **APPS_LOG, DIAG, SSD, USERDATA**
+24. Now click on Flash (bottom right corner) and it can take some time until it starts and you get the question "**A FSC script is found: 34.0. fsc. Do you want to use it?**" Answer her **YES**. Wait until the procedure ends
+25. After the firmware has been flashed, disconnect the smartphone from the cable and start it. Click OK to confirm the info with NFC.
+26. Quickly reactivate USB debugging and we'll go to the next step!
 
 ## Saving DRM Keys
 Reading out the DRM keys is quite easy. After downgrading, the smartphone needs to be briefly configured to enable USB debugging again, see above.
