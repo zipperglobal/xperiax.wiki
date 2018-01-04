@@ -24,7 +24,7 @@ It's like this: The Sony devices have received a certain firmware version. Often
 In addition, Sony devices have so-called "DRM keys". When the bootloader is unlocked, these are lost. However, you can save them, but only under Android 6.0. x. Therefore, some people will have to downgrade their device.
 If the device has to be sent in for repair, you can close the correct firmware bottles (6.0. x), restore the DRM-Keys, close the bootloader and best of all update it to the current firmware.
  
-## Prearrangement
+# Prearrangement
 1. read through the instructions in peace and quiet.  
 2. back up all your files on your phone. After downgrading or unlocking the bootloader all data will be lost!
 For downgrading you need the Flash tool[Full edition (0.9.23.1)] http://www.flashtool.net/downloads.php
@@ -88,7 +88,7 @@ The tool instantly backs up the DRM keys and stores them in the main folder. The
 Read the file only once and check if the files have a size of 2.097.152 bytes, if not, delete the file and start Tool again.
 7. if everything worked out, continue with the unlock bootloader
  
-4.	Bootloader Unlock
+### Bootloader Unlock
 Method 1: Unlock code request via Sony site and enter via terminal
 The unlocking itself is relatively quick. Remember that your IMEI number will be flagged by Sony and you have no guarantee!
 Go back to the Settings > Developer Option > Enable OEM unlock and confirm with ACTIVATE.
