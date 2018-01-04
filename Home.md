@@ -28,7 +28,7 @@ If the device has to be sent in for repair, you can close the correct firmware b
 1. read through the instructions in peace and quiet.  
 2. back up all your files on your phone. After downgrading or unlocking the bootloader all data will be lost!
 For downgrading you need the Flash tool[Full edition (0.9.23.1)] http://www.flashtool.net/downloads.php
-4. unpack and move the folder to any location (ideally: /home/USER/)
+4. unpack and move the folder to any location (ideally: /home/USER/ [Linux] | C:/ [Windows])
 5) Additionally download the "Patch from 0.9.23.1 to 0.9.23.2" on the same page. The file is called "x10flasher. jar" and has to be replaced with the old one in the[Full edition (0.9.23.1)].
 6. if you have Android 7. x pre-installed on your device, you need the appropriate Android 6.0.1 image for the Sony Xperia X. Using XperiFirm you can download the Android 6.0.1 FTF file: https://forum.xda-developers.com/crossdevice-dev/sony/pc-xperifirm-xperia-firmware-downloader-t2834142
 7. and last but not least backup-TA to read the DRM keys: https://forum.xda-developers.com/devdb/project/dl/?id=22173
