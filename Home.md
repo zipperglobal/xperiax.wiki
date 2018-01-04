@@ -82,39 +82,30 @@ Now click on the flash icon in the upper left corner and select Flash Mode in th
 26. Quickly reactivate USB debugging and we'll go to the next step!
 
 **WINDOWS GUIDE**
-You can find the latest version (which is 0.9.23.2 as of now) at the official website.
 
-Setup Flashtool
-
-flashtool
-
-Download the latest version from here and double click on the Exe file to begin installation like you would install any other software. If you didn’t change the name, the file should be named flashtool-xxxxx-windows.exe
- Once installed, go to the installation folder. If unchanged, it is usually C:/flashtool/
-Open the folder named firmwares and select the file named X10_V1_BLRelock.ftf
-Move this file to
-C:/Users/<yourusername>/.flashtool/firmwares/
-Go back to the installation folder and launch flashtool, or you can do that from the Start menu.
+You can find the latest version (which is 0.9.23.2 as of now) at the official website (http://www.flashtool.net/downloads_windows.php).
+Download the latest version from here and double click on the .exe file to begin installation.
+Once installed, go to the installation folder, it is usually **C:/flashtool/**
 You’ll notice there are two versions. If your system is 64-bit, run Flashtool64 otherwise run Flashtool.
 It will then sync the device list from Github. This happens every time you run it. flashtool
-Install Flashtool Drivers
 
-Next, you will need to install drivers for your device. 64-bit versions of Windows 10 and 8 include a “driver signature enforcement” feature. This restricts the system from loading drivers not signed by Microsoft. We will need to temporarily disable this feature. Windows 7 users can directly skip to Step.
+**Install Flashtool Drivers**
 
-Click on Start and then click on the Shutdown button. Press and hold the shift key while clicking Restart. 
-Once you’ve done this, instead of fully rebooting, the blue boot options menu displays. Click on Troubleshoot.
+Next, you will need to install drivers for your device. 64-bit versions of Windows 10 and 8 include a “**driver signature enforcement**” feature. This restricts the system from loading drivers not signed by Microsoft. We will need to temporarily disable this feature. Windows 7 users can directly skip to Step.
 
+1. Click on Start and then click on the Shutdown button. Press and hold the shift key while clicking Restart. 
+Once you’ve done this, instead of fully rebooting, the blue boot options menu displays.
 
-
-Select Advanced options> Startup Settings. 
-Click Restart. When your PC restarts, the Startup Settings menu displays. 
-Select Disable driver signature enforcement by pressing 7 or F7 on your keyboard.
-Your PC will boot with driver signature enforcement disabled and you’ll be able to install Flashtool drivers. The next time you restart your PC, driver signature enforcement will be enabled again.
-Go back to the installation folder and go to the folder named drivers.
+2. Click on **Troubleshoot** Select **Advanced options**> **Startup Settings** Click **Restart**. 
+3. your PC restarts, the Startup Settings menu displays. 
+4. Select Disable driver signature enforcement by pressing 7 or F7 on your keyboard.
+5. PC will boot with driver signature enforcement disabled and you’ll be able to install **Flashtool drivers**. The next time you restart your PC, driver signature enforcement will be enabled again.
+6. Go back to the installation folder and go to the folder named drivers.
 C:/flashtool/drivers/
-Double click on the Flashtool-drivers.exe and click Next.
-Select your device from the large list of devices and Click install.
+Double click on the **Flashtool-drivers.exe** and click **Next**.
+7. Select your device from the large list of devices and Click install.
 Follow the onscreen prompts and say yes to everything. It’s totally safe.
-You are now ready to use Flashtool with your Sony Xperia device.
+8. You are now ready to use Flashtool with your Sony Xperia device.
 
 ## Saving DRM Keys
 Reading out the DRM keys is quite easy. After downgrading, the smartphone needs to be briefly configured to enable USB debugging again, see above.
