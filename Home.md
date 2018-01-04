@@ -13,6 +13,7 @@ Unfortunately there is no information on how to flash SFOS to the device. Most l
 **Terms & conditions:**
 
 **[] I acknowledge that I may void the warranty of my device by unlocking the boot loader.**
+
 **[]I acknowledge that, if Sony does perform any warranty repairs, Sony may charge a service fee for additional costs associated with the modified software.**
 
 Both must be checked and accepted to get the unlock code.
