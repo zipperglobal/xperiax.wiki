@@ -51,8 +51,8 @@ If Xperifirm does not offer a suitable FTF file which you can download directly,
 ## Downgrading 
 
 Downgrading is only necessary if Android 7 (Nougat) is installed on your smartphone. If you have Android 6 (Marshmallow) skip downgrading and continue saving with DRM-Keys! There is a Linux and Windows guide for this part. Which you prefer.
-1. As described above: Secure all your data!
-2. resets the device to factory defaults "Settings > Save & Reset > Scroll down to" Reset to factory defaults "> RESET TELEPHONE
+1. **Secure all your data!**
+2. reset device to factory defaults "Settings > Save & Reset > Scroll down to" Reset to factory defaults "> RESET PHONE
 After restarting, follow the steps that appear on your phone.
 4. activates the developer mode: Setting > About the phone > Tap 7x on build number > Returns to the setting > Developer option > Scrolls down and activates USB debugging and confirms it with OK
 5. shut the smartphone down again
