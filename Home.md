@@ -50,12 +50,13 @@ If Xperifirm does not offer a suitable FTF file which you can download directly,
  
 ## Downgrading 
 
-Downgrading is only necessary if Android 7 (Nougat) is installed on your smartphone. If you have Android 6 (Marshmallow) skip downgrading and continue saving with DRM-Keys!
+Downgrading is only necessary if Android 7 (Nougat) is installed on your smartphone. If you have Android 6 (Marshmallow) skip downgrading and continue saving with DRM-Keys! There is a Linux and Windows guide for this part. Which you prefer.
 1. As described above: Secure all your data!
 2. resets the device to factory defaults "Settings > Save & Reset > Scroll down to" Reset to factory defaults "> RESET TELEPHONE
 After restarting, follow the steps that appear on your phone.
 4. activates the developer mode: Setting > About the phone > Tap 7x on build number > Returns to the setting > Developer option > Scrolls down and activates USB debugging and confirms it with OK
-5. drive the smartphone down again
+5. shut the smartphone down again
+**LINUX GUIDE**
 6. open your terminal on your PC and go to the path where you unpacked the flash tool and enter the following command line: /FlashTool
 7. after the tool is fully loaded we close it again.
 8. under "Preparation" you will find the link to XDA Developers. There you can download the *. exe file. However, Linux users still have to type in a few command lines - Answers every question with "Y". If you get an error message at "cert-sync" it's not so bad, it works anyway.
@@ -77,6 +78,7 @@ Now click on the flash icon in the upper left corner and select Flash Mode in th
 24. Now we click on Flash in the bottom right corner and it can take some time until it starts and you get the question "A FSC script is found: 34.0. fsc. Do you want to use it?" Answer her YES. Wait until the procedure ends
 25. After the firmware has been flashed, disconnect the smartphone from the cable and start it. Click OK to confirm the info with NFC.
 26. Quickly reactivate USB debugging and we'll go to the next step!
+**WINDOWS GUIDE**
 
 ## Saving DRM Keys
 Reading out the DRM keys is quite easy. After downgrading, the smartphone needs to be briefly configured to enable USB debugging again, see above.
