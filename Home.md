@@ -67,6 +67,9 @@ After restarting, follow the steps that appear on your phone.
 10. sudo cert-sync /etc/ssl/certs/ca-certificates. crt
 11. sudo certmgr -ssl -m https://software.sonymobile.com
 12. restarts the FlashTool with root right again.
+
+**Download and Flash Marshmellow**
+
 13. above you have several symbols, click on the black white and round logo with the letters XF.
 14th Xperifirm starts in the new window. On the left side of the 2016 list, select Xperia X - Suzu and F5121.
 15 All available firmware is now listed on the right. Scrolls all the way down and selects 1301-2283 - Internal - Commerial and Journalists.
