@@ -54,8 +54,9 @@ Downgrading is only necessary if Android 7 (Nougat) is installed on your smartph
 1. **Secure all your data!**
 2. reset device to factory defaults "Settings > Save & Reset > Scroll down to" Reset to factory defaults "> RESET PHONE
 After restarting, follow the steps that appear on your phone.
-4. activates the developer mode: Setting > About the phone > Tap 7x on build number > Returns to the setting > Developer option > Scrolls down and activates USB debugging and confirms it with OK
-5. shut the smartphone down again
+3. activates the developer mode: Setting > About the phone > Tap 7x on build number > Returns to the setting > Developer option > Scrolls down and activates USB debugging and confirms it with OK
+4. shut the smartphone down again
+5. Follow **Linux** or **Windows** Guide based on your preferance
 
 ### LINUX GUIDE
 
