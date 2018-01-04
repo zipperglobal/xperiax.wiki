@@ -109,7 +109,7 @@ The phone deletes all files and starts normally.
  
 ### Method 2: Bootloader via FlashTool Unlock
 
-Go back to the Settings > Developer Option > Enable OEM unlock and confirm with ACTIVATE.
+1. Go back to the Settings > Developer Option > Enable OEM unlock and confirm with ACTIVATE.
 2. start FlashTool with root permissions
 3. Click on "BLU" at the top
 4. follow the instructions: turn off the Smartphone, hold down the VOL-DOWN button and connect the USB cable.
