@@ -33,8 +33,7 @@ For downgrading you need the Flash tool[Full edition (0.9.23.1)] http://www.flas
 6. if you have Android 7. x pre-installed on your device, you need the appropriate Android 6.0.1 image for the Sony Xperia X. Using XperiFirm you can download the Android 6.0.1 FTF file: https://forum.xda-developers. com/crossdevice-dev/sony/pc-xperifirm-xperia-firmware-downloader-t2834142
 7. and last but not least backup-TA to read the DRM keys: https://forum.xda-developers. com/devdb/project/dl/? id=22173
 
-In this tutorial the following steps are done:
-Finding out the Customization Version
+## Finding out the Customization Version
 Downgrade (if Android 7. x)
 Saving DRM keys
 Bootloader Unlock
