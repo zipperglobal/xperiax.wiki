@@ -10,7 +10,8 @@ Sony Xperia X - CDA, DRM-Keys, Bootloader
 Topic Guarantee
 Unfortunately there is no information on how to flash SFOS to the device. Most likely you will become an AOSP ROM and the matching SFOS ROM Flashen. Accordingly, you have to unlock your bootloader, which in turn will void your warranty:
 
-**Terms & conditions**
+**Terms & conditions:**
+
 **[] I acknowledge that I may void the warranty of my device by unlocking the boot loader.**
 **[]I acknowledge that, if Sony does perform any warranty repairs, Sony may charge a service fee for additional costs associated with the modified software.**
 
