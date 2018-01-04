@@ -24,7 +24,7 @@ It's like this: The Sony devices have received a certain firmware version. Often
 In addition, Sony devices have so-called "DRM keys". When the bootloader is unlocked, these are lost. However, you can save them, but only under Android 6.0. x. Therefore, some people will have to downgrade their device.
 If the device has to be sent in for repair, you can close the correct firmware bottles (6.0. x), restore the DRM-Keys, close the bootloader and best of all update it to the current firmware.
  
-# Prearrangement
+## Prearrangement
 1. read through the instructions in peace and quiet.  
 2. back up all your files on your phone. After downgrading or unlocking the bootloader all data will be lost!
 For downgrading you need the Flash tool[Full edition (0.9.23.1)] http://www.flashtool.net/downloads.php
@@ -47,7 +47,7 @@ Enter the following code: *#*#7378423#*#*
 5. under "https://xpericheck.com/device/F5121" you can see what firmware you have. With my device e. g."1302-4806" you can see that it is a T-Com firmware: Telekom. de DE. Unfortunately Xperifirm does not offer a suitable FTF file which I can download directly. But don't worry, you can create your own firmware.
 
  
-# Downgrading 
+## Downgrading 
 
 Downgrading is only necessary if Android 7 (Nougat) is installed on your smartphone. If you have Android 6 (Marshmallow) skip downgrading and continue saving with DRM-Keys!
 1. As described above: Secure all your data!
@@ -77,7 +77,7 @@ Now click on the flash icon in the upper left corner and select Flash Mode in th
 25. After the firmware has been flashed, disconnect the smartphone from the cable and start it. Click OK to confirm the info with NFC.
 26. Quickly reactivate USB debugging and we'll go to the next step!
 
-# Saving DRM Keys
+## Saving DRM Keys
 Reading out the DRM keys is quite easy. After downgrading, the smartphone needs to be briefly configured to enable USB debugging again, see above.
 1. connects the smartphone to the computer via USB cable
 In the terminal (PC) change to the path where you unpacked backupTA_v2.
@@ -87,8 +87,8 @@ The tool instantly backs up the DRM keys and stores them in the main folder. The
 Read the file only once and check if the files have a size of 2.097.152 bytes, if not, delete the file and start Tool again.
 7. if everything worked out, continue with the unlock bootloader
  
-# Bootloader Unlock
-## Method 1: Unlock code request via Sony site and enter via terminal
+## Bootloader Unlock
+### Method 1: Unlock code request via Sony site and enter via terminal
 
 The unlocking itself is relatively quick. Remember that your IMEI number will be flagged by Sony and you have no guarantee!
 Go back to the Settings > Developer Option > Enable OEM unlock and confirm with ACTIVATE.
@@ -104,7 +104,7 @@ The phone deletes all files and starts normally.
 9. the smartphone starts and you get the message that your phone is unlocked:"Your device has been unlocked and can't be trust.
 10. enable USB debugging again
  
-## Method 2: Bootloader via FlashTool Unlock
+### Method 2: Bootloader via FlashTool Unlock
 
 Go back to the Settings > Developer Option > Enable OEM unlock and confirm with ACTIVATE.
 2. start FlashTool with root permissions
