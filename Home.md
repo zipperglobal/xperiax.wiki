@@ -44,7 +44,8 @@ The first and easiest step: find out the customization version. In this step it 
 Enter the following code: **\*#\*#7378423#\*#\***
 3. now go to Service Info > Software Info
 4. now scroll down to "Customization Version:" and make a note of the info. For example, my device has the 1302-4806_R5C
-5. under "https://xpericheck.com/device/F5121" you can see what firmware you have. With my device e. g."1302-4806" you can see that it is a T-Com firmware: Telekom. de DE. Unfortunately Xperifirm does not offer a suitable FTF file which I can download directly. But don't worry, you can create your own firmware.
+5. under "https://xpericheck.com/device/F5121" you can see what firmware you have. For example **"1302-4806"** you can see that it is a T-Com firmware: Telekom. de DE.
+If Xperifirm does not offer a suitable FTF file which you can download directly, don't worry you can create your own firmware.
 
  
 ## Downgrading 
