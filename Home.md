@@ -24,7 +24,7 @@ It's like this: The Sony devices have received a certain firmware version. Often
 In addition, Sony devices have so-called "DRM keys". When the bootloader is unlocked, these are lost. However, you can save them, but only under Android 6.0. x. Therefore, some people will have to downgrade their device.
 If the device has to be sent in for repair, you can close the correct firmware bottles (6.0. x), restore the DRM-Keys, close the bootloader and best of all update it to the current firmware.
  
-prearrangement
+## Prearrangement
 1. read through the instructions in peace and quiet.  
 2. back up all your files on your phone. After downgrading or unlocking the bootloader all data will be lost!
 For downgrading you need the Flash tool[Full edition (0.9.23.1)] http://www.flashtool.net/downloads.php
@@ -48,10 +48,10 @@ Enter the following code: *#*#7378423#*#*
 5. under "https://xpericheck.com/device/F5121" you can see what firmware you have. With my device e. g."1302-4806" you can see that it is a T-Com firmware: Telekom. de DE. Unfortunately Xperifirm does not offer a suitable FTF file which I can download directly. But don't worry, you can create your own firmware.
 
  
-2.	Downgrading 
+## Downgrading 
 
 Downgrading is only necessary if Android 7 (Nougat) is installed on your smartphone. If you have Android 6 (Marshmallow) skip downgrading and continue saving with DRM-Keys!
-1st As described above: Secure all your data!
+1. As described above: Secure all your data!
 2. resets the device to factory defaults "Settings > Save & Reset > Scroll down to" Reset to factory defaults "> RESET TELEPHONE
 After restarting, follow the steps that appear on your phone.
 4. activates the developer mode: Setting > About the phone > Tap 7x on build number > Returns to the setting > Developer option > Scrolls down and activates USB debugging and confirms it with OK
