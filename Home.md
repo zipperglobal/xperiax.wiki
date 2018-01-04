@@ -12,9 +12,9 @@ Unfortunately there is no information on how to flash SFOS to the device. Most l
 
 **Terms & conditions:**
 
-**[] I acknowledge that I may void the warranty of my device by unlocking the boot loader.**
+**- [ ] I acknowledge that I may void the warranty of my device by unlocking the boot loader.**
 
-**[]I acknowledge that, if Sony does perform any warranty repairs, Sony may charge a service fee for additional costs associated with the modified software.**
+**- [ ] I acknowledge that, if Sony does perform any warranty repairs, Sony may charge a service fee for additional costs associated with the modified software.**
 
 Both must be checked and accepted to get the unlock code.
 
@@ -181,7 +181,7 @@ After downloading we close XperiaFirm. In FlashTool we are asked if this script 
 Now we follow the step "Android 6.0.1 Flashen" above once more, but take our newer firmware instead. Under Wipe Sin we select everything from "APPS_LOG, DIAG, PERIST, QNOVO, SSD, USERDATA". It is possible that there are fewer entries in your firmware.
 DRM keys
  
-To check the DRM-Keys status we call following code: *#*#7378423#*#*
+To check the DRM-Keys status we call following code: **\*#\*#7378423#\*#\***
 Click on "Service tests > Security" - WIDEVINE and CKB should now have the status:
 **[Key OK][Acive]. OTP_LOCK_STATUS: LOCKED**. Thus our DRM-Keys are available again.
  
