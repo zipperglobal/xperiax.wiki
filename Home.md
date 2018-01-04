@@ -122,12 +122,11 @@ The smartphone starts and you get the message that your phone is unlocked:"Your 
 
 That's it! You have now successfully read out your CDA, possibly made a downgrade, backed up the DRM keys and unlocked your bootloader.
 
-AND IF YOU WANT TO GO BACK TO ANDROID SAFELY
 
 # Sony Xperia X - Resetting to factory settings
  
- 
-How to completely reset your Xperia X back to factory settings. There are some reasons, either you don't like Sailfish OS, you want to sell the device or send it in for repair. The last one is not guaranteed, because you had to unlock the bootloader before. Nevertheless, I'll explain how to install the DRM-Keys on your device and how to install the correct CDA firmware.
+IF YOU WANT TO GO BACK TO ANDROID SAFELY
+To completely reset your Xperia X back to factory settings for some reason, either you don't like Sailfish OS, you want to sell the device or send it in for repair. The last one is not guaranteed, because you had to unlock the bootloader before. Nevertheless, this tells you how to install the DRM-Keys on your device and how to install the correct CDA firmware.
  
 What do we need?
 **Flashtool + XperiFirm**
