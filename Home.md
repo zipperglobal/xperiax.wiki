@@ -106,6 +106,9 @@ Double click on the **Flashtool-drivers.exe** and click **Next**.
 7. Select your device from the large list of devices and Click install.
 Follow the onscreen prompts and say yes to everything. You are now ready to use Flashtool with your Sony Xperia device
 8. Reboot your PC to enter a regular (driver enforced mode)
+
+**Download and Flash Marshmellow**
+
 9. start FlashTool with admin rights
 13. above you have several symbols, click on the black white and round logo with the letters XF.
 14. Xperifirm starts in the new window. On the left side of the 2016 list, select Xperia X - Suzu and F5121.
