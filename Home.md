@@ -188,3 +188,6 @@ Click on "Service tests > Security" - WIDEVINE and CKB should now have the statu
  
 Congratulations! You have now completely reset the device to factory settings. The bootloader is closed when a normal FIrmware is installed. The safety warning disappears when the device is booted.
 
+**Source**:
+- Based on the tutorial on sailfishmods.de by "sailfishmods" translated and edited GynTh0r
+
