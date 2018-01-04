@@ -48,7 +48,7 @@ Enter the following code: *#*#7378423#*#*
 5. under "https://xpericheck.com/device/F5121" you can see what firmware you have. With my device e. g."1302-4806" you can see that it is a T-Com firmware: Telekom. de DE. Unfortunately Xperifirm does not offer a suitable FTF file which I can download directly. But don't worry, you can create your own firmware.
 
  
-## Downgrading 
+# Downgrading 
 
 Downgrading is only necessary if Android 7 (Nougat) is installed on your smartphone. If you have Android 6 (Marshmallow) skip downgrading and continue saving with DRM-Keys!
 1. As described above: Secure all your data!
@@ -78,7 +78,7 @@ Now click on the flash icon in the upper left corner and select Flash Mode in th
 25. After the firmware has been flashed, disconnect the smartphone from the cable and start it. Click OK to confirm the info with NFC.
 26. Quickly reactivate USB debugging and we'll go to the next step!
 
-3.	Saving DRM Keys
+# Saving DRM Keys
 Reading out the DRM keys is quite easy. After downgrading, the smartphone needs to be briefly configured to enable USB debugging again, see above.
 1. connects the smartphone to the computer via USB cable
 In the terminal (PC) change to the path where you unpacked backupTA_v2.
@@ -88,8 +88,9 @@ The tool instantly backs up the DRM keys and stores them in the main folder. The
 Read the file only once and check if the files have a size of 2.097.152 bytes, if not, delete the file and start Tool again.
 7. if everything worked out, continue with the unlock bootloader
  
-### Bootloader Unlock
-Method 1: Unlock code request via Sony site and enter via terminal
+# Bootloader Unlock
+## Method 1: Unlock code request via Sony site and enter via terminal
+
 The unlocking itself is relatively quick. Remember that your IMEI number will be flagged by Sony and you have no guarantee!
 Go back to the Settings > Developer Option > Enable OEM unlock and confirm with ACTIVATE.
 Two. Now we need the unlock code. You can get it on the Sony site. SONY PAGE  https://developer.sonymobile.com/unlockbootloader/email-verification/ 
@@ -104,7 +105,8 @@ The phone deletes all files and starts normally.
 9. the smartphone starts and you get the message that your phone is unlocked:"Your device has been unlocked and can't be trust.
 10. enable USB debugging again
  
-Method 2: Bootloader via FlashTool Unlock
+## Method 2: Bootloader via FlashTool Unlock
+
 Go back to the Settings > Developer Option > Enable OEM unlock and confirm with ACTIVATE.
 2. start FlashTool with root permissions
 3. Click on "BLU" at the top
@@ -123,22 +125,22 @@ That's it! You have now successfully read out your CDA, possibly made a downgrad
 
 AND IF YOU WANT TO GO BACK TO ANDROID SAFELY
 
-Sony Xperia X - Resetting everything to factory settings
+# Sony Xperia X - Resetting to factory settings
  
  
 How to completely reset your Xperia X back to factory settings. There are some reasons, either you don't like Sailfish OS, you want to sell the device or send it in for repair. The last one is not guaranteed, because you had to unlock the bootloader before. Nevertheless, I'll explain how to install the DRM-Keys on your device and how to install the correct CDA firmware.
  
 What do we need?
-Flashtool + XperiFirm
-Android 6.0.1 (Commercial and Journalists)
-Android Firmware with your CDA/Branding
-TWRP-Recovery (Download)
-your saved DRM-Keys file
-approach
+**Flashtool + XperiFirm**
+**Android 6.0.1 (Commercial and Journalists)**
+**Android Firmware with your CDA/Branding**
+**TWRP-Recovery (Download)**
+**your saved DRM-Keys file**
+**approach**
 
 The following steps are taken. First we play Android 6.0.1, then TWRP to import the DRM keys. We get the right firmware with the right CDA/Branding information and transfer it to your smartphone.
  
-Android 6.0.1 Flashing
+## Android 6.0.1 Flashing
 
  
 We already have the matching FTF file from part 1, if not, please read the first part.
@@ -152,14 +154,14 @@ As soon as the flash process is finished you will be asked to disconnect the mic
 Skip all questions and settings that are asked at the start to get into the menu.
 Go to Settings > About the phone > tap build number 7 times to activate the developer option. Activates "USB debugging". Turns the unit off.
  
-TWRP recovery
+## TWRP recovery
 
  
 Open the terminal and change to the folder where you downloaded the TWRP image.
 with the following command line flash us TWRP (red mark may differ): sudo fastboot flash recovery twrp-3.1.1.1-suzu-2017.07.16. img
 Unplug the cable and start the phone with VOL-DOWN + On/Off button pressed and release the power button when the phone is turned on. TWRP is started.
  
-Importing DRM Keys
+## Importing DRM Keys
 
  
 We are located and in TWRP-Recovery
@@ -169,7 +171,7 @@ In TWRP we start the file manager "Advance > File Manager" and go to the "extern
 On the PC, enter the following in the terminal: adb shell dd if=/data/local/tmp/TAbackup. img of=/dev/block/bootdevice/by-name/TA
 Disconnect the USB cable and switch the device off again: TWRP > Reboot > Shutdown
  
-Android with real CMA/Branding Flashen
+## Android with real CMA/Branding Flashen
 
  
 Starts the FlashTool with root-calculator: sudo. /FlashTool
@@ -180,10 +182,10 @@ a new window appears. There we can download the firmware directly.
 After downloading we close XperiaFirm. In FlashTool we are asked if this script should be used? Let's answer with YES. FlashTool prepares the firmware and saves it in the correct path.
 Now we follow the step "Android 6.0.1 Flashen" above once more, but take our newer firmware instead. Under Wipe Sin we select everything from "APPS_LOG, DIAG, PERIST, QNOVO, SSD, USERDATA". It is possible that there are fewer entries in your firmware.
 DRM keys
-
  
 To check the DRM-Keys status we call following code: *#*#7378423#*#*
-Click on "Service tests > Security" - WIDEVINE and CKB should now have the status:[Key OK][Acive]. OTP_LOCK_STATUS: LOCKED. Thus our DRM-Keys are available again.
+Click on "Service tests > Security" - WIDEVINE and CKB should now have the status:
+**[Key OK][Acive]. OTP_LOCK_STATUS: LOCKED**. Thus our DRM-Keys are available again.
  
 Congratulations! You have now completely reset the device to factory settings. The bootloader is closed when a normal FIrmware is installed. The safety warning disappears when the device is booted.
 
