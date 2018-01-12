@@ -4,6 +4,22 @@
 2. Check device out of box has 6.0.1 / 1 March 2016 Security level / Build Number (34.0.A.1.264 / R2A) in Settings -> About phone
 3. Tap on build number enough times to 'become developer'
 4. Settings -> Developer Options -> Enable USB debugging
+5. Install adb and fastboot on your computer if you don't already have it
+6. open the Phone App, enter the following code: **\*#\*#7378423#\*#\***
+7. now go to Service Info > Software Info
+8. now scroll down to "Customization Version:" and make a note of the info. For example, my device has the 1302-4806_R5C
+9. Download and unzip https://forum.xda-developers.com/crossdevice-dev/sony/universal-dirtycow-based-ta-backup-t3514236
+10. Plug in the phone using USB cable to the computer
+11. Do a 'adb shell' to connect up the device, answer yes on USB debugging and mark it's able to do it permanently
+12. Run ./backupTA.sh
+13. Make sure the TA_*.img file is 2M of length
+14. Go back to the Settings > Developer Options > Enable OEM unlock and confirm with ACTIVATE.
+15. Now we need the unlock code. You can get it on the Sony site. SONY PAGE  https://developer.sonymobile.com/unlockbootloader/email-verification/ 
+16. enter a valid e-mail address. You will receive an email where you can complete the verification by clicking on "Click here to proceed".
+17. a new tab opens where you have to enter your IMEI number (IMEI No. you will find e. g. in which you can call *#06#). Additionally you have to click on the two agreements below. This will void your warranty and any repair will be charged. If you agree to this, click on "Submit".
+
+
+== Old ==
 
 Sony Xperia X - CDA, DRM-Keys, Bootloader
 
@@ -34,7 +50,7 @@ For downgrading you need the Flash tool[Full edition (0.9.23.1)] http://www.flas
 7. and last but not least backup-TA to read the DRM keys: https://forum.xda-developers.com/devdb/project/dl/?id=22173
 
 ## Finding out the Customization Version
-Downgrade (if Android 7. x)
+Downgrade (if Android 7.x)
 Saving DRM keys
 Bootloader Unlock
 
