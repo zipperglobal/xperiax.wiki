@@ -17,6 +17,9 @@
 15. Now we need the unlock code. You can get it on the Sony site. SONY PAGE  https://developer.sonymobile.com/unlockbootloader/email-verification/ 
 16. enter a valid e-mail address. You will receive an email where you can complete the verification by clicking on "Click here to proceed".
 17. a new tab opens where you have to enter your IMEI number (IMEI No. you will find e. g. in which you can call *#06#). Additionally you have to click on the two agreements below. This will void your warranty and any repair will be charged. If you agree to this, click on "Submit".
+18. We'll turn off the phone. Hold the VOL UP, that is PLUS button and connect the device via USB cable to the PC. Now you are in Fastboot Mode
+19. Now type in the unlock code that the site above gave you (fastboot -i something) in Terminal
+20. Type 'fastboot reboot'
 
 
 == Old ==
