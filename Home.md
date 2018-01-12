@@ -13,6 +13,10 @@
 11. Do a 'adb shell' to connect up the device, answer yes on USB debugging and mark it's able to do it permanently
 12. Run ./backupTA.sh
 13. Make sure the TA_*.img file is 2M of length
+14. Go and update device to latest version in software update (or you'll regret it later)
+
+... 
+
 14. Go back to the Settings > Developer Options > Enable OEM unlock and confirm with ACTIVATE.
 15. Now we need the unlock code. You can get it on the Sony site. SONY PAGE  https://developer.sonymobile.com/unlockbootloader/email-verification/ 
 16. enter a valid e-mail address. You will receive an email where you can complete the verification by clicking on "Click here to proceed".
